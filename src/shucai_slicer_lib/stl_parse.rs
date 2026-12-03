@@ -16,18 +16,18 @@ impl StlAscii {
 
 pub struct Facet {
     normal: (f32, f32, f32),
-    point_a: (f32, f32, f32),
-    point_b: (f32, f32, f32),
-    point_c: (f32, f32, f32),
+    _point_a: (f32, f32, f32),
+    _point_b: (f32, f32, f32),
+    _point_c: (f32, f32, f32),
 }
 
 impl Facet {
     pub fn new() -> Facet {
         Facet {
             normal: (1.021323e+01, 1.021323e+01, 1.021323e+01),
-            point_a: (1.021323e+01, 1.021323e+01, 1.021323e+01),
-            point_b: (1.021323e+01, 1.021323e+01, 1.021323e+01),
-            point_c: (1.021323e+01, 1.021323e+01, 1.021323e+01),
+            _point_a: (1.021323e+01, 1.021323e+01, 1.021323e+01),
+            _point_b: (1.021323e+01, 1.021323e+01, 1.021323e+01),
+            _point_c: (1.021323e+01, 1.021323e+01, 1.021323e+01),
         }
     }
 }
